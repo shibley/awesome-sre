@@ -58,6 +58,8 @@ If you see an entry that is no longer maintained or is not a good fit, please su
 
 ## Monitoring
 
+* [API Status Check](https://apistatuscheck.com) - Monitor API health, status pages, and SLO compliance across your stack. Free tier available.
+
 *Tools and systems for monitoring and instrumentation of services.*
 
 * [Prometheus](https://prometheus.io)
